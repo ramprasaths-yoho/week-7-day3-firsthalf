@@ -1,0 +1,6 @@
+sentence-transformers>=2.7
+numpy
+scikit-learn
+pytest
+# optional: LLM-based department detection
+# anthropic
